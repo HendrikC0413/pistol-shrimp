@@ -1,0 +1,30 @@
+[gd_scene format=3 uid="uid://dsh4wap6gauti"]
+
+[ext_resource type="Script" uid="uid://c2357dud1jn1r" path="res://Scripts/main.gd" id="1_h2yge"]
+[ext_resource type="PackedScene" uid="uid://cd875mso0xyq2" path="res://player.tscn" id="1_ig7tw"]
+[ext_resource type="Texture2D" uid="uid://bjqfeb6iknuxk" path="res://res/imgs/alexandra_koch-ai-generated-8817656.jpg" id="2_0xm2m"]
+
+[sub_resource type="Curve2D" id="Curve2D_0xm2m"]
+
+[node name="Main" type="Node2D" unique_id=2013401306]
+script = ExtResource("1_h2yge")
+
+[node name="Background" type="Sprite2D" parent="." unique_id=1463701696]
+z_index = -10
+position = Vector2(270, 480)
+scale = Vector2(0.28169015, 0.32000002)
+texture = ExtResource("2_0xm2m")
+
+[node name="Player" parent="." unique_id=1682772234 instance=ExtResource("1_ig7tw")]
+z_index = 10
+
+[node name="MobSpawner" type="Node2D" parent="." unique_id=1111863882]
+
+[node name="Path2D" type="Path2D" parent="." unique_id=692254904]
+curve = SubResource("Curve2D_0xm2m")
+
+[node name="BulletContainer" type="Node2D" parent="." unique_id=586588368]
+
+[node name="EnemyContainer" type="Node2D" parent="." unique_id=1876159997]
+
+[node name="HUD" type="CanvasLayer" parent="." unique_id=194371736]

@@ -1,0 +1,22 @@
+[gd_scene format=3 uid="uid://c470f35kcah60"]
+
+[ext_resource type="Texture2D" uid="uid://cuklbuhuatg60" path="res://res/imgs/clker-free-vector-images-pill-48397.svg" id="1_7k104"]
+
+[sub_resource type="CapsuleShape2D" id="CapsuleShape2D_4gyqm"]
+radius = 4.0719347
+height = 24.082983
+
+[node name="Enemy" type="RigidBody2D" unique_id=2092663122]
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=783948094]
+rotation = 1.9844394
+scale = Vector2(0.05, 0.05)
+texture = ExtResource("1_7k104")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1120261785]
+rotation = -0.08726646
+shape = SubResource("CapsuleShape2D_4gyqm")
+
+[node name="VisibleOnScreenNotifier2D" type="VisibleOnScreenNotifier2D" parent="." unique_id=1033904009]
+rotation = -0.16580628
+rect = Rect2(-4, -12, 8, 24)

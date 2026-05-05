@@ -1,0 +1,23 @@
+[gd_scene format=3 uid="uid://bse1nerihpfq5"]
+
+[node name="HUD" type="CanvasLayer" unique_id=1559996199]
+
+[node name="ScoreLabel" type="Label" parent="." unique_id=1522764626]
+offset_right = 40.0
+offset_bottom = 23.0
+
+[node name="MessageLabel" type="Label" parent="." unique_id=932468357]
+offset_right = 40.0
+offset_bottom = 23.0
+
+[node name="StartButton" type="Button" parent="." unique_id=370110615]
+offset_right = 8.0
+offset_bottom = 8.0
+
+[node name="QuitButton" type="Button" parent="." unique_id=1151587788]
+offset_right = 8.0
+offset_bottom = 8.0
+
+[node name="LifeLabel" type="Label" parent="." unique_id=1587929063]
+offset_right = 40.0
+offset_bottom = 23.0
